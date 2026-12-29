@@ -1,0 +1,8 @@
+[
+ {"id": "discount", "issue": "A 10% discount on 2000 yen gives the wrong price."},
+ {"id": "tax", "issue": "Tax-included prices are sometimes 1 yen too high."},
+ {"id": "cart", "issue": "The cart total is too low when someone buys several of the same item."},
+ {"id": "inventory", "issue": "Customers cannot order the last items in stock."},
+ {"id": "delivery", "issue": "Delivery dates fall on weekends."},
+ {"id": "money", "issue": "Importing prices crashes on some strings from Japanese spreadsheets."}
+]
